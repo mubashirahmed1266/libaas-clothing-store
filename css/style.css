@@ -2513,3 +2513,800 @@ img {
     object-fit: cover;
     object-position: center;
 }
+
+/* =========================================
+   LIBAS - BEST SELLERS BUTTON FIX
+========================================= */
+
+#best-sellers {
+    padding: 85px 5%;
+    background: #f8f7f3;
+}
+
+#best-sellers-grid {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+#best-sellers-grid .product-card {
+    background: #ffffff;
+    border: 1px solid #eeece6;
+    overflow: hidden;
+}
+
+#best-sellers-grid .product-info {
+    padding: 20px 16px;
+}
+
+#best-sellers-grid .quick-view-btn {
+    position: static;
+    display: block;
+    width: 100%;
+    transform: none;
+    opacity: 1;
+    margin: 0 0 10px;
+    padding: 12px;
+    background: #ffffff;
+    color: #173d32;
+    border: 1px solid #173d32;
+    font-size: 11px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+#best-sellers-grid .quick-view-btn:hover {
+    background: #d2ae70;
+    border-color: #d2ae70;
+    color: #173d32;
+}
+
+#best-sellers-grid .add-to-cart {
+    display: block;
+    width: 100%;
+    margin-top: 0;
+    padding: 13px;
+    background: #173d32;
+    color: #ffffff;
+    border: 1px solid #173d32;
+}
+
+#best-sellers-grid .add-to-cart:hover {
+    background: #d2ae70;
+    border-color: #d2ae70;
+    color: #173d32;
+}
+
+/* =========================================
+   ABOUT LIBAS - LAYOUT FIX
+========================================= */
+
+.about-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+    padding: 95px 7%;
+    background: #ffffff;
+}
+
+.about-section .about-image {
+    width: 100%;
+}
+
+.about-content {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-content-card {
+    width: 100%;
+}
+
+.about-content-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.about-content-card h2 span:first-child {
+    color: #252525 !important;
+}
+
+.about-content-card h2 span:last-child {
+    color: #b18a55 !important;
+}
+
+.about-content-card p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.about-content-card .btn {
+    margin-top: 15px;
+}
+
+/* =========================================
+   CUSTOMER TESTIMONIALS
+========================================= */
+
+.testimonials-section {
+    padding: 85px 5%;
+    background: #f3f1eb;
+}
+
+.testimonials-grid {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.testimonials-grid .testimonial-card {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 35px 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid #e9e5dc;
+}
+
+.testimonial-card::before {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 90px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    border: 3px solid #d2ae70;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 20px;
+}
+
+.testimonial-card:nth-child(1)::before {
+    background-image: url("https://i.pravatar.cc/150?img=12");
+}
+
+.testimonial-card:nth-child(2)::before {
+    background-image: url("https://i.pravatar.cc/150?img=13");
+}
+
+.testimonial-card:nth-child(3)::before {
+    background-image: url("https://i.pravatar.cc/150?img=47");
+}
+
+.testimonial-card p {
+    min-height: 80px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.9;
+    font-style: normal;
+}
+
+.testimonial-card h4 {
+    display: block;
+    margin-top: 15px;
+    color: #173d32;
+}
+
+/* =========================================
+   LIBAS NEWSLETTER
+========================================= */
+
+.newsletter-section {
+    width: 100%;
+    padding: 85px 5%;
+    background: #173d32;
+    text-align: center;
+}
+
+.newsletter-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.newsletter-section h2 {
+    color: #ffffff;
+    font-size: 39px;
+}
+
+.newsletter-section p {
+    color: #e0e5e1;
+}
+
+#newsletter-form {
+    display: flex;
+    max-width: 550px;
+    margin: auto;
+}
+
+#newsletter-email {
+    flex: 1;
+    min-width: 0;
+}
+
+/* =========================================
+   FINAL RESPONSIVE FIXES
+========================================= */
+
+@media (max-width: 1000px) {
+
+    #best-sellers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-section {
+        gap: 30px;
+        padding: 70px 5%;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+
+    .about-section {
+        grid-template-columns: 1fr;
+        padding: 60px 5%;
+    }
+
+    .about-content {
+        max-width: 600px;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonials-grid .testimonial-card {
+        max-width: 500px;
+        margin: auto;
+    }
+
+    #best-sellers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+
+    #best-sellers {
+        padding: 55px 4%;
+    }
+
+    #best-sellers-grid {
+        gap: 10px;
+    }
+
+    #best-sellers-grid .product-info {
+        padding: 12px 9px;
+    }
+
+    #best-sellers-grid .product-info h3 {
+        font-size: 14px;
+    }
+
+    #best-sellers-grid .quick-view-btn,
+    #best-sellers-grid .add-to-cart {
+        padding: 10px 5px;
+        font-size: 9px;
+    }
+
+    .about-content-card h2 {
+        font-size: 30px;
+    }
+
+    .newsletter-section h2 {
+        font-size: 29px;
+    }
+}
+
+/* FIX: THREE SECTIONS VERTICAL LAYOUT */
+
+.about-section,
+.testimonials-section,
+.newsletter-section {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    clear: both;
+    float: none !important;
+    position: relative;
+}
+
+/* Keep each section on a separate row */
+.about-section {
+    order: 1;
+}
+
+.testimonials-section {
+    order: 2;
+}
+
+.newsletter-section {
+    order: 3;
+}
+
+/* Remove unwanted side-by-side layout */
+.about-section,
+.testimonials-section,
+.newsletter-section {
+    flex: 0 0 100% !important;
+    grid-column: 1 / -1 !important;
+}
+
+/* Testimonials section container */
+.testimonials-section .container {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Keep testimonial content properly aligned */
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+.testimonials-grid .testimonial-card {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+/* Responsive layout */
+@media (max-width: 900px) {
+    .testimonials-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* FULL-WIDTH SECTION DESIGN */
+
+/* OUR STORY */
+.about-section {
+    width: 100% !important;
+    max-width: 100% !important;
+    background: var(--cream) !important;
+    border-radius: 0 !important;
+    margin: 0 !important;
+    padding: 100px 7% !important;
+    box-shadow: none !important;
+}
+
+.about-section .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* WHAT OUR CUSTOMERS SAY */
+.testimonials-section {
+    width: 100% !important;
+    max-width: 100% !important;
+    background: var(--cream) !important;
+    border-radius: 0 !important;
+    margin: 0 !important;
+    padding: 100px 7% !important;
+    box-shadow: none !important;
+}
+
+.testimonials-section .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* JOIN THE LIBAS COMMUNITY */
+.newsletter-section {
+    width: 100% !important;
+    max-width: 100% !important;
+    background: var(--primary) !important;
+    border-radius: 0 !important;
+    margin: 0 !important;
+    padding: 90px 7% !important;
+    box-shadow: none !important;
+}
+
+.newsletter-section .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* HIDE CUSTOMER NAMES */
+.testimonial-card h4 {
+    display: none !important;
+}
+
+/* REDUCE GAP BETWEEN OUR STORY AND TESTIMONIALS */
+
+.about-section {
+    padding-bottom: 45px !important;
+    margin-bottom: 0 !important;
+}
+
+.testimonials-section {
+    padding-top: 45px !important;
+    margin-top: 0 !important;
+}
+
+
+/* JOIN LIBAS COMMUNITY - FULL WIDTH BACKGROUND */
+
+.newsletter-section {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: calc(50% - 50vw) !important;
+    background: var(--primary) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 80px 7% !important;
+}
+
+.newsletter-section .container {
+    width: 100% !important;
+    max-width: 100px !important;
+    margin: 0 auto !important;
+    background: transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* =====================================
+   LIBAS FUNCTIONALITY ELEMENTS
+===================================== */
+
+
+/* PRODUCT FILTERS */
+
+.product-filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 30px auto;
+}
+
+.filter-btn {
+    padding: 10px 25px;
+    border: 1px solid var(--primary);
+    background: transparent;
+    color: var(--primary);
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--primary);
+    color: #fff;
+}
+
+
+/* PRODUCT SEARCH */
+
+.product-search {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto 35px;
+}
+
+.product-search input {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid #d5c9b8;
+    background: #fff;
+    outline: none;
+    font-family: inherit;
+}
+
+.product-search input:focus {
+    border-color: var(--primary);
+}
+
+
+/* NO PRODUCTS MESSAGE */
+
+.no-products {
+    text-align: center;
+    padding: 30px 15px;
+    color: var(--primary);
+    font-size: 16px;
+}
+
+
+/* CART DRAWER */
+
+.cart-drawer {
+    position: fixed;
+    top: 0;
+    right: -450px;
+    width: 420px;
+    max-width: 100%;
+    height: 100vh;
+    background: #fff;
+    z-index: 1002;
+    display: flex;
+    flex-direction: column;
+    transition: right 0.35s ease;
+    padding: 25px;
+}
+
+.cart-drawer.active {
+    right: 0;
+}
+
+.cart-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    z-index: 1001;
+    transition: 0.3s ease;
+}
+
+.cart-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e5e0d8;
+}
+
+.cart-header button {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px 0;
+}
+
+.cart-empty {
+    text-align: center;
+    padding: 45px 10px;
+    color: #777;
+}
+
+.cart-empty i {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.cart-empty h3 {
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.cart-footer {
+    padding-top: 20px;
+    border-top: 1px solid #e5e0d8;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: var(--primary);
+    color: #fff;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.checkout-btn:hover {
+    background: var(--secondary);
+}
+
+
+/* CART ITEM */
+
+.cart-item {
+    display: flex;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #e5e0d8;
+}
+
+.cart-item img {
+    width: 85px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-info h4 {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.cart-item-price {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.cart-item-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cart-item-controls button {
+    width: 27px;
+    height: 27px;
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: pointer;
+}
+
+.remove-cart-item {
+    border: none !important;
+    color: #b33a3a;
+    background: transparent !important;
+    margin-left: auto;
+}
+
+
+/* PRODUCT DETAILS MODAL */
+
+.product-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.65);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+}
+
+.product-modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    width: 100%;
+    max-width: 850px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 30px;
+    background: #fff;
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 2;
+    width: 35px;
+    height: 35px;
+    border: none;
+    background: #fff;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.modal-product-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.modal-product-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.modal-product-info h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--primary);
+}
+
+.modal-product-info #modal-price {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.modal-product-info #modal-description {
+    line-height: 1.7;
+    color: #666;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .cart-drawer {
+        width: 100%;
+        right: -100%;
+    }
+
+    .modal-content {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .modal-product-image img {
+        height: 260px;
+    }
+
+    .product-filters {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 9px 18px;
+    }
+
+}

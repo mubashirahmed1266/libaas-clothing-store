@@ -13,7 +13,7 @@
 
     <meta name="author" content="LIBAS">
 
-    <title>LIBAS | pakistani Elegance</title>
+    <title>LIBAS | Pakistani Elegance</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,6 +30,9 @@
     <!-- Main CSS -->
     <link rel="stylesheet" href="/03-Libaas Website/css/style.css">
 
+    <!-- JavaScript -->
+    <script src="/03-Libaas Website/js/script.js" defer></script>
+
 </head>
 
 <body>
@@ -40,63 +43,59 @@
 
         <div class="header-container">
 
-            <a href="index.html" class="logo">
-
+            <a href="#home" class="logo">
                 <img
                     src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='90' viewBox='0 0 280 90'%3E%3Crect width='280' height='90' fill='white' fill-opacity='0'/%3E%3Ctext x='140' y='55' text-anchor='middle' font-family='Georgia,serif' font-size='48' letter-spacing='9' fill='%232C3027'%3ELIBAS%3C/text%3E%3Cpath d='M82 70 H198' stroke='%23B18A55' stroke-width='1.5'/%3E%3C/svg%3E"
-                    alt="LIBAS Premium Pakistani Fashion Logo">
-
+                    alt="LIBAS Logo">
             </a>
-
 
             <nav class="navbar" id="navbar">
 
                 <ul class="nav-links">
-
-                    <li><a href="index.html" class="active">Home</a></li>
-
+                    <li><a href="#home">Home</a></li>
                     <li><a href="#men-collection">Men</a></li>
-
                     <li><a href="#women-collection">Women</a></li>
-
                     <li><a href="#new-arrivals">New Arrivals</a></li>
-
                     <li><a href="#about">About Us</a></li>
-
                     <li><a href="#contact">Contact</a></li>
-
                 </ul>
 
             </nav>
 
-
             <div class="header-actions">
 
-                <button class="icon-btn" id="search-toggle" aria-label="Open search">
+                <button class="icon-btn" id="search-toggle" type="button"
+                    aria-label="Open search">
                     <i class="fa-solid fa-magnifying-glass"></i>
                 </button>
 
-                <button class="icon-btn cart-toggle" id="cart-toggle" aria-label="Open shopping cart">
+                <button class="icon-btn cart-toggle" id="cart-toggle"
+                    type="button" aria-label="Open shopping cart">
+
                     <i class="fa-solid fa-bag-shopping"></i>
                     <span class="cart-count" id="cart-count">0</span>
+
                 </button>
 
-                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+                <button class="menu-toggle" id="menu-toggle"
+                    type="button" aria-label="Toggle navigation">
+
                     <i class="fa-solid fa-bars"></i>
+
                 </button>
 
             </div>
 
         </div>
 
-
-        <!-- SEARCH -->
+        <!-- HEADER SEARCH -->
 
         <div class="search-container" id="search-container">
 
             <form id="search-form">
 
-                <input type="search"
+                <input
+                    type="search"
                     id="search-input"
                     placeholder="Search your favourite collection..."
                     autocomplete="off">
@@ -113,7 +112,6 @@
 
 
     <main>
-
 
         <!-- HERO SECTION -->
 
@@ -150,7 +148,6 @@
 
             </div>
 
-
             <div class="hero-image">
 
                 <img
@@ -161,7 +158,6 @@
             </div>
 
         </section>
-
 
 
         <!-- MEN COLLECTION -->
@@ -181,106 +177,63 @@
 
             </div>
 
-
             <div class="collection-grid">
-
-
-                <!-- SHALWAR KAMEEZ -->
 
                 <a href="#new-arrivals" class="collection-card">
 
                     <img
-                       src="https://janan.com/cdn/shop/files/AL-KS-3372_2.jpg?v=1795088147&width=1080"
-                        alt="Pakistani Men's Traditional Shalwar Kameez"
-                        loading="lazy">
+                        src="https://janan.com/cdn/shop/files/AL-KS-3372_2.jpg?v=1795088147&width=1080"
+                        alt="Men's Shalwar Kameez" loading="lazy">
 
                     <div class="collection-info">
-
                         <h3>Shalwar Kameez</h3>
-
-                        <span>
-                            Explore Collection
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </span>
-
+                        <span>Explore Collection <i class="fa-solid fa-arrow-right"></i></span>
                     </div>
 
                 </a>
-
-
-                <!-- KURTA -->
 
                 <a href="#new-arrivals" class="collection-card">
 
                     <img
                         src="https://uk.junaidjamshed.com/cdn/shop/files/AL-ET-KS-3011_2_546a212e-83a2-487d-abc2-6473f99094b7_1200x1200.jpg?v=1779081919"
-                        alt="Pakistani Men's Traditional Kurta"
-                        loading="lazy">
+                        alt="Men's Kurta" loading="lazy">
 
                     <div class="collection-info">
-
                         <h3>Kurta</h3>
-
-                        <span>
-                            Explore Collection
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </span>
-
+                        <span>Explore Collection <i class="fa-solid fa-arrow-right"></i></span>
                     </div>
 
                 </a>
-
-
-                <!-- WAISTCOAT -->
 
                 <a href="#new-arrivals" class="collection-card">
 
                     <img
                         src="https://amiradnan.com/cdn/shop/files/ClassicJamawarBeigeTraditionalWaistcoat_1.png?v=1764997031&width=1080"
-                        alt="Pakistani Traditional Jamawar Waistcoat"
-                        loading="lazy">
+                        alt="Traditional Waistcoat" loading="lazy">
 
                     <div class="collection-info">
-
                         <h3>Waistcoats</h3>
-
-                        <span>
-                            Explore Collection
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </span>
-
+                        <span>Explore Collection <i class="fa-solid fa-arrow-right"></i></span>
                     </div>
 
                 </a>
-
-
-                <!-- FORMAL WEAR -->
 
                 <a href="#new-arrivals" class="collection-card">
 
                     <img
                         src="https://theworldofhsy.com/cdn/shop/files/deep-green-waistcoat-shalwar-kameez-front.jpg?v=1756791455&width=1000"
-                        alt="Pakistani Men's Premium Formal Shalwar Kameez"
-                        loading="lazy">
+                        alt="Men's Formal Wear" loading="lazy">
 
                     <div class="collection-info">
-
                         <h3>Formal Wear</h3>
-
-                        <span>
-                            Explore Collection
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </span>
-
+                        <span>Explore Collection <i class="fa-solid fa-arrow-right"></i></span>
                     </div>
 
                 </a>
 
-
             </div>
 
         </section>
-
 
 
         <!-- WOMEN COLLECTION -->
@@ -300,106 +253,63 @@
 
             </div>
 
-
             <div class="collection-grid">
-
-
-                <!-- FORMAL WEAR -->
 
                 <a href="#new-arrivals" class="collection-card">
 
                     <img
                         src="https://www.mariab.pk/cdn/shop/files/SFW2416PinkFront.jpg?v=1726491435"
-                        alt="Pakistani Women's Embroidered Formal Dress"
-                        loading="lazy">
+                        alt="Women's Formal Wear" loading="lazy">
 
                     <div class="collection-info">
-
                         <h3>Formal Wear</h3>
-
-                        <span>
-                            Explore Collection
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </span>
-
+                        <span>Explore Collection <i class="fa-solid fa-arrow-right"></i></span>
                     </div>
 
                 </a>
-
-
-                <!-- CASUAL WEAR -->
 
                 <a href="#new-arrivals" class="collection-card">
 
                     <img
                         src="https://beechtree.pk/cdn/shop/files/BT12406UN004402_2.jpg?v=1721046099&width=1000"
-                        alt="Pakistani Women's Casual Eastern Wear"
-                        loading="lazy">
+                        alt="Women's Casual Wear" loading="lazy">
 
                     <div class="collection-info">
-
                         <h3>Casual Wear</h3>
-
-                        <span>
-                            Explore Collection
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </span>
-
+                        <span>Explore Collection <i class="fa-solid fa-arrow-right"></i></span>
                     </div>
 
                 </a>
-
-
-                <!-- UNSTITCHED -->
 
                 <a href="#new-arrivals" class="collection-card">
 
                     <img
                         src="https://bonanzasatrangi.com/cdn/shop/files/WUS25P3087_5.jpg?v=1756534803&width=1000"
-                        alt="Pakistani Women's Unstitched Three Piece Suit"
-                        loading="lazy">
+                        alt="Unstitched Suit" loading="lazy">
 
                     <div class="collection-info">
-
                         <h3>Unstitched</h3>
-
-                        <span>
-                            Explore Collection
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </span>
-
+                        <span>Explore Collection <i class="fa-solid fa-arrow-right"></i></span>
                     </div>
 
                 </a>
-
-
-                <!-- PRINTED -->
 
                 <a href="#new-arrivals" class="collection-card">
 
                     <img
                         src="https://www.designerdhaage.com/cdn/shop/files/SapphirePakistaniLawnPrintedSuitSAP203_1_600x.jpg?v=1748537386"
-                        alt="Pakistani Women's Printed Lawn Suit"
-                        loading="lazy">
+                        alt="Printed Lawn Suit" loading="lazy">
 
                     <div class="collection-info">
-
                         <h3>Printed</h3>
-
-                        <span>
-                            Explore Collection
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </span>
-
+                        <span>Explore Collection <i class="fa-solid fa-arrow-right"></i></span>
                     </div>
 
                 </a>
 
-
             </div>
 
         </section>
-
 
 
         <!-- NEW ARRIVALS -->
@@ -419,41 +329,40 @@
 
             </div>
 
-
-            <!-- PRODUCT FILTERS -->
+            <!-- CATEGORY FILTERS -->
 
             <div class="product-filters" id="product-filters">
 
-                <button class="filter-btn active" data-filter="all">
+                <button type="button" class="filter-btn active" data-filter="all">
                     All
                 </button>
 
-                <button class="filter-btn" data-filter="men">
+                <button type="button" class="filter-btn" data-filter="men">
                     Men
                 </button>
 
-                <button class="filter-btn" data-filter="women">
+                <button type="button" class="filter-btn" data-filter="women">
                     Women
                 </button>
 
             </div>
 
-
             <!-- PRODUCT SEARCH -->
 
             <div class="product-search">
 
-                <input type="search"
+                <input
+                    type="search"
                     id="product-search"
-                    placeholder="Search products...">
+                    placeholder="Search products..."
+                    autocomplete="off"
+                    aria-label="Search products">
 
             </div>
-
 
             <!-- PRODUCTS GRID -->
 
             <div class="products-grid" id="products-grid">
-
 
                 <!-- PRODUCT 1 -->
 
@@ -461,7 +370,8 @@
                     data-id="product-1"
                     data-category="men"
                     data-name="Classic Pakistani Shalwar Kameez"
-                    data-price="8500">
+                    data-price="8500"
+                    data-description="Classic Pakistani Shalwar Kameez with elegant traditional styling.">
 
                     <div class="product-image">
 
@@ -469,10 +379,9 @@
 
                         <img
                             src="https://janan.com/cdn/shop/files/jjks-33443_3.jpg?v=1759582784&width=900"
-                            alt="Classic Pakistani Men's Shalwar Kameez"
-                            loading="lazy">
+                            alt="Classic Shalwar Kameez" loading="lazy">
 
-                        <button class="quick-view-btn"
+                        <button type="button" class="quick-view-btn"
                             data-product-id="product-1">
                             Quick View
                         </button>
@@ -487,7 +396,7 @@
 
                         <p class="product-price">Rs. 8,500</p>
 
-                        <button class="add-to-cart"
+                        <button type="button" class="add-to-cart"
                             data-product-id="product-1">
                             Add to Cart
                         </button>
@@ -497,14 +406,14 @@
                 </article>
 
 
-
                 <!-- PRODUCT 2 -->
 
                 <article class="product-card"
                     data-id="product-2"
                     data-category="men"
                     data-name="Traditional Men's Waistcoat"
-                    data-price="9500">
+                    data-price="9500"
+                    data-description="Traditional Jamawar Waistcoat for a sophisticated Pakistani look.">
 
                     <div class="product-image">
 
@@ -512,10 +421,9 @@
 
                         <img
                             src="https://amiradnan.com/cdn/shop/files/ClassicJamawarBeigeTraditionalWaistcoat_1.png?v=1764997031&width=1080"
-                            alt="Traditional Pakistani Men's Jamawar Waistcoat"
-                            loading="lazy">
+                            alt="Traditional Waistcoat" loading="lazy">
 
-                        <button class="quick-view-btn"
+                        <button type="button" class="quick-view-btn"
                             data-product-id="product-2">
                             Quick View
                         </button>
@@ -530,7 +438,7 @@
 
                         <p class="product-price">Rs. 9,500</p>
 
-                        <button class="add-to-cart"
+                        <button type="button" class="add-to-cart"
                             data-product-id="product-2">
                             Add to Cart
                         </button>
@@ -540,14 +448,14 @@
                 </article>
 
 
-
                 <!-- PRODUCT 3 -->
 
                 <article class="product-card"
                     data-id="product-3"
                     data-category="women"
                     data-name="Printed Lawn Suit"
-                    data-price="6500">
+                    data-price="6500"
+                    data-description="Beautiful printed Pakistani Lawn Suit for everyday elegance.">
 
                     <div class="product-image">
 
@@ -555,10 +463,9 @@
 
                         <img
                             src="https://www.designerdhaage.com/cdn/shop/files/SapphirePakistaniLawnPrintedSuitSAP203_1_600x.jpg?v=1748537386"
-                            alt="Women's Pakistani Printed Lawn Suit"
-                            loading="lazy">
+                            alt="Printed Lawn Suit" loading="lazy">
 
-                        <button class="quick-view-btn"
+                        <button type="button" class="quick-view-btn"
                             data-product-id="product-3">
                             Quick View
                         </button>
@@ -573,7 +480,7 @@
 
                         <p class="product-price">Rs. 6,500</p>
 
-                        <button class="add-to-cart"
+                        <button type="button" class="add-to-cart"
                             data-product-id="product-3">
                             Add to Cart
                         </button>
@@ -583,14 +490,14 @@
                 </article>
 
 
-
                 <!-- PRODUCT 4 -->
 
                 <article class="product-card"
                     data-id="product-4"
                     data-category="women"
                     data-name="Embroidered Formal Suit"
-                    data-price="12500">
+                    data-price="12500"
+                    data-description="Elegant embroidered Pakistani Formal Suit for special occasions.">
 
                     <div class="product-image">
 
@@ -598,10 +505,9 @@
 
                         <img
                             src="https://www.mariab.pk/cdn/shop/files/SFW2416PinkFront.jpg?v=1726491435"
-                            alt="Women's Pakistani Embroidered Formal Suit"
-                            loading="lazy">
+                            alt="Embroidered Formal Suit" loading="lazy">
 
-                        <button class="quick-view-btn"
+                        <button type="button" class="quick-view-btn"
                             data-product-id="product-4">
                             Quick View
                         </button>
@@ -616,7 +522,7 @@
 
                         <p class="product-price">Rs. 12,500</p>
 
-                        <button class="add-to-cart"
+                        <button type="button" class="add-to-cart"
                             data-product-id="product-4">
                             Add to Cart
                         </button>
@@ -625,16 +531,13 @@
 
                 </article>
 
-
             </div>
-
 
             <p class="no-products" id="no-products" hidden>
                 No products found.
             </p>
 
         </section>
-
 
 
         <!-- PROMOTIONAL BANNER -->
@@ -667,168 +570,236 @@
         </section>
 
 
-
         <!-- BEST SELLERS -->
 
-<section class="products-section" id="best-sellers">
+        <section class="products-section" id="best-sellers">
 
-    <div class="section-heading">
-        <span class="section-subtitle">CUSTOMER FAVOURITES</span>
-        <h2>Best Sellers</h2>
-        <p>
-            Discover the most loved styles
-            from our Eastern Wear collections.
-        </p>
-    </div>
+            <div class="section-heading">
 
-    <div class="products-grid" id="best-sellers-grid">
+                <span class="section-subtitle">CUSTOMER FAVOURITES</span>
 
-        <!-- PRODUCT 1 -->
-        <article class="product-card"
-            data-id="best-1"
-            data-category="men"
-            data-name="Premium Shalwar Kameez"
-            data-price="8500">
+                <h2>Best Sellers</h2>
 
-            <div class="product-image">
-                <span class="product-badge">Best Seller</span>
+                <p>
+                    Discover the most loved styles
+                    from our Eastern Wear collections.
+                </p>
 
-                <img
-                    src="https://janan.com/cdn/shop/files/AL-KS-3372_2.jpg?v=1795088147&width=1080"
-                    alt="Premium Pakistani Shalwar Kameez"
-                    loading="lazy">
             </div>
 
-            <div class="product-info">
-                <span class="product-category">Men's Wear</span>
-                <h3>Premium Shalwar Kameez</h3>
-                <p class="product-price">Rs. 8,500</p>
+            <div class="products-grid" id="best-sellers-grid">
+
+                <!-- BEST SELLER 1 -->
+
+                <article class="product-card"
+                    data-id="best-1"
+                    data-category="men"
+                    data-name="Premium Shalwar Kameez"
+                    data-price="8500"
+                    data-description="Premium Pakistani Shalwar Kameez with timeless traditional elegance.">
+
+                    <div class="product-image">
+
+                        <span class="product-badge">Best Seller</span>
+
+                        <img
+                            src="https://janan.com/cdn/shop/files/AL-KS-3372_2.jpg?v=1795088147&width=1080"
+                            alt="Premium Shalwar Kameez" loading="lazy">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">Men's Wear</span>
+
+                        <h3>Premium Shalwar Kameez</h3>
+
+                        <p class="product-price">Rs. 8,500</p>
+
+                        <button type="button" class="quick-view-btn"
+                            data-product-id="best-1">
+                            Quick View
+                        </button>
+
+                        <button type="button" class="add-to-cart"
+                            data-product-id="best-1">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BEST SELLER 2 -->
+
+                <article class="product-card"
+                    data-id="best-2"
+                    data-category="men"
+                    data-name="Traditional Waistcoat"
+                    data-price="9500"
+                    data-description="Premium traditional Jamawar Waistcoat.">
+
+                    <div class="product-image">
+
+                        <span class="product-badge">Best Seller</span>
+
+                        <img
+                            src="https://amiradnan.com/cdn/shop/files/ClassicJamawarBeigeTraditionalWaistcoat_1.png?v=1764997031&width=1080"
+                            alt="Traditional Waistcoat" loading="lazy">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">Men's Wear</span>
+
+                        <h3>Traditional Waistcoat</h3>
+
+                        <p class="product-price">Rs. 9,500</p>
+
+                        <button type="button" class="quick-view-btn"
+                            data-product-id="best-2">
+                            Quick View
+                        </button>
+
+                        <button type="button" class="add-to-cart"
+                            data-product-id="best-2">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BEST SELLER 3 -->
+
+                <article class="product-card"
+                    data-id="best-3"
+                    data-category="women"
+                    data-name="Printed Lawn Suit"
+                    data-price="6500"
+                    data-description="Beautiful Pakistani Printed Lawn Suit.">
+
+                    <div class="product-image">
+
+                        <span class="product-badge">Best Seller</span>
+
+                        <img
+                            src="https://www.designerdhaage.com/cdn/shop/files/SapphirePakistaniLawnPrintedSuitSAP203_1_600x.jpg?v=1748537386"
+                            alt="Printed Lawn Suit" loading="lazy">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">Women's Wear</span>
+
+                        <h3>Printed Lawn Suit</h3>
+
+                        <p class="product-price">Rs. 6,500</p>
+
+                        <button type="button" class="quick-view-btn"
+                            data-product-id="best-3">
+                            Quick View
+                        </button>
+
+                        <button type="button" class="add-to-cart"
+                            data-product-id="best-3">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BEST SELLER 4 -->
+
+                <article class="product-card"
+                    data-id="best-4"
+                    data-category="women"
+                    data-name="Embroidered Formal Suit"
+                    data-price="12500"
+                    data-description="Elegant Pakistani Embroidered Formal Suit.">
+
+                    <div class="product-image">
+
+                        <span class="product-badge">Best Seller</span>
+
+                        <img
+                            src="https://www.mariab.pk/cdn/shop/files/SFW2416PinkFront.jpg?v=1726491435"
+                            alt="Embroidered Formal Suit" loading="lazy">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">Women's Wear</span>
+
+                        <h3>Embroidered Formal Suit</h3>
+
+                        <p class="product-price">Rs. 12,500</p>
+
+                        <button type="button" class="quick-view-btn"
+                            data-product-id="best-4">
+                            Quick View
+                        </button>
+
+                        <button type="button" class="add-to-cart"
+                            data-product-id="best-4">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
             </div>
-        </article>
+
+        </section>
 
 
-        <!-- PRODUCT 2 -->
-        <article class="product-card"
-            data-id="best-2"
-            data-category="men"
-            data-name="Traditional Waistcoat"
-            data-price="9500">
+        <!-- ABOUT LIBAS -->
 
-            <div class="product-image">
-                <span class="product-badge">Best Seller</span>
+        <section class="about-section" id="about">
 
-                <img
-                    src="https://amiradnan.com/cdn/shop/files/ClassicJamawarBeigeTraditionalWaistcoat_1.png?v=1764997031&width=1080"
-                    alt="Traditional Jamawar Waistcoat"
-                    loading="lazy">
+            <div class="about-image"></div>
+
+            <div class="about-content">
+
+                <div class="about-content-card">
+
+                    <span class="section-subtitle">OUR STORY</span>
+
+                    <h2>
+                        <span>The Elegance of</span>
+                        <span>Pakistani Heritage</span>
+                    </h2>
+
+                    <p>
+                        At LIBAS, we believe fashion is more than
+                        just clothing. It is an expression of
+                        culture, tradition and individuality.
+                    </p>
+
+                    <p>
+                        Our collections celebrate the richness
+                        of Pakistani Eastern Wear, bringing together
+                        traditional designs, beautiful fabrics
+                        and timeless elegance.
+                    </p>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Discover LIBAS
+                    </a>
+
+                </div>
+
             </div>
 
-            <div class="product-info">
-                <span class="product-category">Men's Wear</span>
-                <h3>Traditional Waistcoat</h3>
-                <p class="product-price">Rs. 9,500</p>
-            </div>
-        </article>
-
-
-        <!-- PRODUCT 3 -->
-        <article class="product-card"
-            data-id="best-3"
-            data-category="women"
-            data-name="Printed Lawn Suit"
-            data-price="6500">
-
-            <div class="product-image">
-                <span class="product-badge">Best Seller</span>
-
-                <img
-                    src="https://www.designerdhaage.com/cdn/shop/files/SapphirePakistaniLawnPrintedSuitSAP203_1_600x.jpg?v=1748537386"
-                    alt="Pakistani Printed Lawn Suit"
-                    loading="lazy">
-            </div>
-
-            <div class="product-info">
-                <span class="product-category">Women's Wear</span>
-                <h3>Printed Lawn Suit</h3>
-                <p class="product-price">Rs. 6,500</p>
-            </div>
-        </article>
-
-
-        <!-- PRODUCT 4 -->
-        <article class="product-card"
-            data-id="best-4"
-            data-category="women"
-            data-name="Embroidered Formal Suit"
-            data-price="12500">
-
-            <div class="product-image">
-                <span class="product-badge">Best Seller</span>
-
-                <img
-                    src="https://www.mariab.pk/cdn/shop/files/SFW2416PinkFront.jpg?v=1726491435"
-                    alt="Pakistani Embroidered Formal Suit"
-                    loading="lazy">
-            </div>
-
-            <div class="product-info">
-                <span class="product-category">Women's Wear</span>
-                <h3>Embroidered Formal Suit</h3>
-                <p class="product-price">Rs. 12,500</p>
-            </div>
-        </article>
-
-    </div>
-
-</section>
-
-
-<!-- ABOUT LIBAS -->
-
-<section class="about-section" id="about">
-
-    <div class="about-image">
-
-        
-
-    </div>
-
-    <div class="about-content">
-
-        <div class="about-content-card">
-
-            <span class="section-subtitle">
-                OUR STORY
-            </span>
-
-            <h2>
-                <span>The Elegance of</span>
-                <span>Pakistani Heritage</span>
-            </h2>
-
-            <p>
-                At LIBAS, we believe fashion is more than
-                just clothing. It is an expression of
-                culture, tradition and individuality.
-            </p>
-
-            <p>
-                Our collections celebrate the richness
-                of Pakistani Eastern Wear, bringing together
-                traditional designs, beautiful fabrics
-                and timeless elegance.
-            </p>
-
-            <a href="#contact" class="btn btn-primary">
-                Discover LIBAS
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
+        </section>
 
 
         <!-- TESTIMONIALS -->
@@ -845,14 +816,11 @@
 
             </div>
 
-
             <div class="testimonials-grid">
 
                 <div class="testimonial-card">
 
-                    <div class="testimonial-stars">
-                        ★★★★★
-                    </div>
+                    <div class="testimonial-stars">★★★★★</div>
 
                     <p>
                         Beautiful traditional designs and
@@ -863,12 +831,9 @@
 
                 </div>
 
-
                 <div class="testimonial-card">
 
-                    <div class="testimonial-stars">
-                        ★★★★★
-                    </div>
+                    <div class="testimonial-stars">★★★★★</div>
 
                     <p>
                         The quality and overall experience
@@ -879,12 +844,9 @@
 
                 </div>
 
-
                 <div class="testimonial-card">
 
-                    <div class="testimonial-stars">
-                        ★★★★★
-                    </div>
+                    <div class="testimonial-stars">★★★★★</div>
 
                     <p>
                         A beautiful collection celebrating
@@ -900,16 +862,13 @@
         </section>
 
 
-
         <!-- NEWSLETTER -->
 
         <section class="newsletter-section">
 
             <div class="newsletter-content">
 
-                <span class="section-subtitle">
-                    STAY CONNECTED
-                </span>
+                <span class="section-subtitle">STAY CONNECTED</span>
 
                 <h2>Join the LIBAS Community</h2>
 
@@ -918,10 +877,10 @@
                     collections and updates.
                 </p>
 
-
                 <form id="newsletter-form">
 
-                    <input type="email"
+                    <input
+                        type="email"
                         id="newsletter-email"
                         placeholder="Enter your email address"
                         required>
@@ -936,9 +895,7 @@
 
         </section>
 
-
     </main>
-
 
 
     <!-- FOOTER -->
@@ -946,7 +903,6 @@
     <footer class="footer" id="contact">
 
         <div class="footer-container">
-
 
             <div class="footer-column footer-brand">
 
@@ -958,7 +914,6 @@
                     Celebrating Pakistani fashion through
                     timeless designs, elegance and tradition.
                 </p>
-
 
                 <div class="social-links">
 
@@ -979,27 +934,19 @@
             </div>
 
 
-
             <div class="footer-column">
 
                 <h3>Quick Links</h3>
 
                 <ul>
-
-                    <li><a href="index.html">Home</a></li>
-
+                    <li><a href="#home">Home</a></li>
                     <li><a href="#men-collection">Men</a></li>
-
                     <li><a href="#women-collection">Women</a></li>
-
                     <li><a href="#new-arrivals">New Arrivals</a></li>
-
                     <li><a href="#about">About Us</a></li>
-
                 </ul>
 
             </div>
-
 
 
             <div class="footer-column">
@@ -1007,19 +954,13 @@
                 <h3>Customer Support</h3>
 
                 <ul>
-
                     <li><a href="#contact">Contact Us</a></li>
-
                     <li><a href="#contact">Shipping Information</a></li>
-
                     <li><a href="#contact">Return Policy</a></li>
-
                     <li><a href="#contact">FAQs</a></li>
-
                 </ul>
 
             </div>
-
 
 
             <div class="footer-column">
@@ -1043,7 +984,6 @@
 
             </div>
 
-
         </div>
 
 
@@ -1058,33 +998,51 @@
     </footer>
 
 
-
-    <!-- SHOPPING CART DRAWER -->
+    <!-- SHOPPING CART OVERLAY -->
 
     <div class="cart-overlay" id="cart-overlay"></div>
 
 
-    <aside class="cart-drawer" id="cart-drawer">
+    <!-- SHOPPING CART DRAWER -->
+
+    <aside class="cart-drawer" id="cart-drawer"
+        aria-label="Shopping cart">
 
         <div class="cart-header">
 
             <h2>Your Shopping Bag</h2>
 
-            <button id="close-cart" aria-label="Close cart">
+            <button type="button" id="close-cart"
+                aria-label="Close cart">
+
                 <i class="fa-solid fa-xmark"></i>
+
             </button>
 
         </div>
 
 
-        <div class="cart-items" id="cart-items">
+        <!-- EMPTY CART MESSAGE -->
 
-            <p class="empty-cart">
-                Your shopping bag is empty.
-            </p>
+        <div class="cart-empty" id="cart-empty">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            <h3>Your bag is empty</h3>
+
+            <p>Add your favourite products to get started.</p>
 
         </div>
 
+
+        <!-- CART ITEMS WILL BE ADDED HERE BY JAVASCRIPT -->
+
+        <div class="cart-items" id="cart-items">
+
+        </div>
+
+
+        <!-- CART FOOTER -->
 
         <div class="cart-footer">
 
@@ -1096,14 +1054,17 @@
 
             </div>
 
-            <button class="checkout-btn" id="checkout-btn">
+            <button type="button" class="checkout-btn"
+                id="checkout-btn">
+
+                <i class="fa-brands fa-whatsapp"></i>
                 Order via WhatsApp
+
             </button>
 
         </div>
 
     </aside>
-
 
 
     <!-- PRODUCT DETAILS MODAL -->
@@ -1112,8 +1073,8 @@
 
         <div class="modal-content">
 
-            <button class="modal-close" id="modal-close"
-                aria-label="Close product details">
+            <button type="button" class="modal-close"
+                id="modal-close" aria-label="Close product details">
 
                 <i class="fa-solid fa-xmark"></i>
 
@@ -1137,8 +1098,11 @@
 
                 <p id="modal-description"></p>
 
-                <button class="add-to-cart" id="modal-add-to-cart">
+                <button type="button" class="add-to-cart"
+                    id="modal-add-to-cart">
+
                     Add to Cart
+
                 </button>
 
             </div>
@@ -1147,11 +1111,6 @@
 
     </div>
 
-
-
-    <!-- JAVASCRIPT -->
-
-    <script src="js/script.js"></script>
 
 </body>
 
