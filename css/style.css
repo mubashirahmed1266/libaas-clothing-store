@@ -3310,3 +3310,43 @@ img {
     }
 
 }
+
+/* CART QUANTITY CONTROLS */
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+.quantity-controls button {
+    width: 28px;
+    height: 28px;
+    border: 1px solid #b18a55;
+    background: transparent;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.quantity-controls span {
+    font-weight: 600;
+}
+
+/* PRODUCT SUBTOTAL */
+
+.cart-item-subtotal {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* REMOVE BUTTON */
+
+.remove-cart-item {
+    border: none;
+    background: transparent;
+    color: #a33;
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 13px;
+}
